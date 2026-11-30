@@ -1,1 +1,206 @@
+<!DOCTYPE html> 
+<!--Aquest és un comentari HTML destinat a humans. HTML significa Llenguatge de Marques d'Hipertext. Hiper
+text significa que va més enllà del text, imatges, videos, enllaços, gifs, stickers, audios etc...-->
 
+<html lang="ca">
+  <!--La llengua utilitzada dins del codi és català, si fos Espanyol seria "es", anglés "en", alemany "de", francés "fr" -->
+<head> 
+  <!--Tots els HTML es divideixen en 2 parts, "head" i "body". El head conté informació per la màquina i el body conté 
+  indormació per la persona-->
+  <meta charset="UTF-8">
+  <!--Meta vol dir metainformació es a dir informació sobre la informació, charset vol dir conjunt (set) de caràcters
+  (char) i (UTF-8) és un format que permet que surtin lletres com la "Ç" o la "Ñ" o "els accents" i un milió de caràcters i 
+  emoticones diferents. UTF significa Unicode Transformation Format de 8 bits -->
+ 
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!--És una metainformació que diu que tot el que veiem en aquesta pàgina s'adaptarà al tamany del dispositiu perquè
+  width és l'amplada i device-widht és l'amplada del dispositiu. Vol dir que es veurà bé en un móbil, tablet, pc, cinèma etc. Això es diu disseny
+  adaptable o "responsive design"-->
+  <title>Comparem IA vs Google acadèmic</title>
+  <!--Que "title" és el títol de la pestanya del navegador. -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!--La línia anterior fa que sigui possible crear un menú desplegable amb bootstrap i que les línies 26-80  -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" rel="stylesheet">
+  <!--Les pàgines web que començen amb CDN "Content Delibery Network" són molt importants en informàtica i en codi perquè 
+  fan possible incloure en el nostre codi una biblioteca. En aquest cas la biblioteca és del tipus CSS "Cascade Style Sheet"
+  que significa fulls d'estils en cascada. Ho sabem perquè acaba en .CSS. CSS és un llenguatge de programació diferent a HTML.
+  Amb CSS podem cambiar l'estil de la web, per exemple: tipus de lletra, marges, mida de la lletra, colors... etc. En canvi,
+  amb HTML, programem només l'esquelet o estructura bàsica que uneix tot. Per últim existeix el Javascript que permet
+  el comportament interactiu i els canvis. La suma de HTML més CSS més Javascript permet fer qualsevol pàgina web. Els 
+  videojocs, tenen molt Javascript. Per exemple: Si nosaltes fòssim una pàgina web seriem l'esquelet = HTML, després
+  CSS seria la nostra roba inclós la nostra carn i el Javascript ens permetria: respirar, moure'ns, estudiar...etc.
+  En una casa HTML serien les bigues i les parets, l'estil seria la pintura de les parets, i el Javascript seria l'alarma
+ el timbre, els llums o el rec automàtic.-->
+  
+  <style>
+    /*L'etiqueta de dalt significa que cambiem de llenguatge i ara escribim en CSS. Ara els comentaris es posen amb un
+   asterisc i una barra inclinada a diferència del HTML que es posava <!-- -->. Si porta asterisc barra és un comentari multilinia
+    i si porta dos barres inclinades al principi i cap al final és un comentari d'una linia per Javascript.*/
+ /* L'estructura del CSS no té menor que ni major que. Sempre té l'estructura
+    etiqueta {
+    propietat1: valor1;
+    propietat2: valor2
+    {
+    
+    Exemples:
+    En el codi HTML jo he escrit un titol <h1> Estudiem la Pera </h1>
+    h1 és una etiqueta de HTML que permet fer titols molt grans com h2 que faria el titol més petit fins a h6 que és el més petit possible
+     En el codi CSS el que fem es modificar el HTML, si vull modificar el titol h1 he d'ecriure:
+    h1{
+    color: green;
+    font-size: 32 px;
+    font-family: sans-serif;
+    }
+    Amb això hem aconseguit cambiar l'estil del titol, concretament el color negre-verd i la mida és 32 pixels i el tipus de lletra és sans-serif*/
+    /*Només hi ha tres tipus de families de lletres que es diuen: sans-serif, serif i monospace*/
+    
+    /* 1. Submenús en mode fosc */
+    body[data-bs-theme="dark"] .dropdown-menu {
+      background-color: #2c2c2c !important;
+      border-color: #444;
+    }
+    body[data-bs-theme="dark"] .dropdown-item {
+      color: #f8f9fa !important;
+    }
+    body[data-bs-theme="dark"] .dropdown-item:hover,
+    body[data-bs-theme="dark"] .dropdown-item:focus {
+      background-color: #3c3c3c !important;
+      color: #ffffff !important;
+    }
+
+    /* 2. Botó mode fosc/clar només icona */
+    #themeToggle {
+      border: none;
+      background: transparent;
+      font-size: 1.3rem;
+      color: inherit;
+    }
+
+    /* 3. Hamburguesa blanca en mode fosc */
+    .navbar-toggler {
+      border: none;
+    }
+    .navbar-toggler-icon {
+      background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='rgba%280,0,0,0.7%29' stroke-width='2' stroke-linecap='round' stroke-miterlimit='10' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e");
+    }
+    body[data-bs-theme="dark"] .navbar-toggler-icon {
+      background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='rgba%28255,255,255,0.9%29' stroke-width='2' stroke-linecap='round' stroke-miterlimit='10' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e");
+    }
+
+    /* 4. Logo circular i adaptatiu */
+    .logo {
+      width: 40px;
+      height: 40px;
+      object-fit: cover;
+    }
+    @media (max-width: 576px) {
+      .logo {
+        width: 30px;
+        height: 30px;
+      }
+    }
+    @media (min-width: 992px) {
+      .logo {
+        width: 50px;
+        height: 50px;
+      }
+    }
+  </style>
+</head>
+<body data-bs-theme="light">
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-light shadow sticky-top">
+    <div class="container-fluid">
+      <!-- 5. Logo i text -->
+      <a class="navbar-brand d-flex align-items-center" href="#">
+        <img src="logo.png" alt="Logo" class="logo rounded-circle me-2">
+        <span class="fw-bold">Web del Wasim</span>
+      </a>
+
+      <!-- Botó menú mòbil -->
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <!-- Menú -->
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+          <!-- Projecte 1 -->
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" id="proj1Dropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+              <i class="fa-solid fa-diagram-project me-1"></i> IA vs Google acadèmic
+            </a>
+            <ul class="dropdown-menu" aria-labelledby="proj1Dropdown">
+              <li><a class="dropdown-item" href="https://imartine724.github.io/ia"><i class="fa-solid fa-code me-1"></i> Comparem fonts d'informació</a></li>
+              <li><a class="dropdown-item" href="#"><i class="fa-solid fa-database me-1"></i> Projecte 1.2</a></li>
+            </ul>
+          </li>
+          <!-- Projecte 2 -->
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" id="proj2Dropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+              <i class="fa-solid fa-folder-open me-1"></i> Projecte 2
+            </a>
+            <ul class="dropdown-menu" aria-labelledby="proj2Dropdown">
+              <li><a class="dropdown-item" href="#"><i class="fa-solid fa-chart-line me-1"></i> Projecte 2.1</a></li>
+              <li><a class="dropdown-item" href="#"><i class="fa-solid fa-cogs me-1"></i> Projecte 2.2</a></li>
+            </ul>
+          </li>
+        </ul>
+        <!-- Botó mode clar/fosc -->
+        <button id="themeToggle" class="ms-2"><i class="fa-solid fa-moon"></i></button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Contingut -->
+  <main class="container py-5">
+    <h1 class="display-5 fw-bold mb-4">Comparació de la IA i google acadèmic</h1>
+     <p class="lead">La IA que utilitzarem es un LLM o model de llenguatge gegant com chatgpt i Gemini,Claude, Copilot, Grok i perplexity
+       <a href="https://agora.xtec.cat/ies-pompeu-fabra-martorell/">Institut Pompeu Fabra</a> de la matèria de Digitalització</p>
+    <p class="lead">Aquesta és una plantilla web amb menú desplegable, icones Font Awesome, mode clar i fosc, i disseny responsiu per mòbil i ordinador utilitzant Bootstrap 5.3.8.
+      Aquest és el punt de partida per editar tot i fer projectes amb el professor Francesc Pérez.</p>
+ <p class="lead">Els temes que farem els tres trimestres són:
+ <ul>
+    L'objectiu és tenir un <b>esperit crític i científic</b> en la recerca d'informació comparant l'informació
+     de '<a href="https://scholar.google.com/?hl=ca/"> Google Acadèmic</a> amb
+       un model de llenguatge gegant
+      <i> LLM (Large Language Model)/</i> que no és 
+       intel·ligència artificial general perquè no existeix perquè és inteligencia artificial estreta.
+       Cada estudiant estudiarà una fruita o verdura diferent i compararem 
+       jo en el meu cas estudiaré la Pera ecològica i convencional
+   concretament si hi ha diferencies estadísticament significatives i
+       si té més nutrients beneficiosos com: 
+       vitamines, minerals, polifenols, carotenoides... etc, una pera ecològica o una convencional</p>
+ <p class="lead"> He buscat en google acadèmic '' Pyrus communis conventional vs organic '' i he trobat diversos
+   articles científics que citaré en format APA7 amb taules i gràfics amb experiments reals</p>
+  
+       <p class="lead"> El primer article que compararé amb una IA té la següent referència APA7.
+         APA7 vol dir associació Americana de Psicòlegs sèptima edició. És molt important perquè és un sistema
+         de citar articles científics que comença amb emb els cognoms dels autors i l'inicial del nom seguit de
+         l'any de publicació entre parèntesi i a continuació el títol de l'article i el nom de la revista i 
+         per finalitzar en volum de la revista i la pàgina inicial i final</p>
+       M CARBONARO,*,† M MATTERA,
+† S NICOLI,
+P BERGAMO,
+‡ AND M CAPPELLONI†
+      
+         <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+         <script>
+    // Mode clar/fosc amb canvi d'icona
+    const themeToggle = document.getElementById('themeToggle');
+    const themeIcon = themeToggle.querySelector('i'); 
+
+    themeToggle.addEventListener('click', () => {
+      if (document.body.getAttribute('data-bs-theme') === 'dark') {
+        document.body.setAttribute('data-bs-theme', 'light');
+        themeIcon.classList.remove('fa-sun');
+        themeIcon.classList.add('fa-moon');
+      } else {
+        document.body.setAttribute('data-bs-theme', 'dark');
+        themeIcon.classList.remove('fa-moon');
+        themeIcon.classList.add('fa-sun');
+      }
+    });
+  </script>
+</body>
+</html>
