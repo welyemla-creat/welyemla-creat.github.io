@@ -168,9 +168,7 @@ window.MathJax = {
   per a cada grup. Pots veure les dades de l'article en la seguent captura de pantalla:
   <img src="taula1.png">
   <p>La taula anterior prové de l'article científic: </p>
-  <p>Carbonaro M., Mattera M., Nicoli S., Bergamo P., Cappelloni M.(2002) Modulation of Antioxidant
-    Compounds in Organic vs Conventional Fruit (Peach, Prunus persica L., and Pear,Pyrus 
-    communis L.) J. Agric. Food Chem. 50, 5458−5462. <a href="https://doi.org/10.1021/jf0202584">DOI</a></p>
+  <p>M. Nunes-Damaceno, N. Muñoz-Ferreiro, M.A. Romero-Rodríguez ,  M.L. Vázquez-Odériz,(2013) A comparison of kiwi fruit from conventional, integrated and organic production systems. <a href="https://www.sciencedirect.com/science/article/abs/pii/S0023643813001539">DOI</a></p>
 </div>
 
 <!-- ============================================================ -->
