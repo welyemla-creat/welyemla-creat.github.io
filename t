@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Estudi de la pera ecològica i convencional</title>
+<title>Estudi del kiwi ecològic i convencional</title>
 
 <script>
 window.MathJax = {
