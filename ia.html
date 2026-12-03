@@ -1,67 +1,71 @@
-<!DOCTYPE html> 
-<!--Aquest és un comentari HTML destinat a humans. HTML significa Llenguatge de Marques d'Hipertext. Hiper
-text significa que va més enllà del text, imatges, videos, enllaços, gifs, stickers, audios etc...-->
-
+<!DOCTYPE html>
+<!-- Aquest és un comentari html destinat per a humans. HTML significa Llenguatge de Marques de HiperTexts. Hiper
+Text significa que va més enllà del text, imatges, videos, enllaços, gifts, stickers, audios, etc...-->
 <html lang="ca">
-  <!--La llengua utilitzada dins del codi és català, si fos Espanyol seria "es", anglés "en", alemany "de", francés "fr" -->
-<head> 
-  <!--Tots els HTML es divideixen en 2 parts, "head" i "body". El head conté informació per la màquina i el body conté 
-  indormació per la persona-->
+  <!--La llengua utilitzada dins el codi és català , si fos espanyol seria "es", anglès "en", alemany "de", francés "fr"-->
+<head>
+  <!-- Tots els HTML és divideixen en dos parts "head" i "body". El head conté informació per la màquina i el body conté 
+    informació per la persona.-->
   <meta charset="UTF-8">
-  <!--Meta vol dir metainformació es a dir informació sobre la informació, charset vol dir conjunt (set) de caràcters
-  (char) i (UTF-8) és un format que permet que surtin lletres com la "Ç" o la "Ñ" o "els accents" i un milió de caràcters i 
-  emoticones diferents. UTF significa Unicode Transformation Format de 8 bits -->
- 
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <!--És una metainformació que diu que tot el que veiem en aquesta pàgina s'adaptarà al tamany del dispositiu perquè
-  width és l'amplada i device-widht és l'amplada del dispositiu. Vol dir que es veurà bé en un móbil, tablet, pc, cinèma etc. Això es diu disseny
-  adaptable o "responsive design"-->
-  <title>Comparem IA vs Google acadèmic</title>
-  <!--Que "title" és el títol de la pestanya del navegador. -->
-  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
-  <!--La línia anterior fa que sigui possible crear un menú desplegable amb bootstrap i que les línies 26-80  -->
-  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" rel="stylesheet">
-  <!--Les pàgines web que començen amb CDN "Content Delibery Network" són molt importants en informàtica i en codi perquè 
-  fan possible incloure en el nostre codi una biblioteca. En aquest cas la biblioteca és del tipus CSS "Cascade Style Sheet"
-  que significa fulls d'estils en cascada. Ho sabem perquè acaba en .CSS. CSS és un llenguatge de programació diferent a HTML.
-  Amb CSS podem cambiar l'estil de la web, per exemple: tipus de lletra, marges, mida de la lletra, colors... etc. En canvi,
-  amb HTML, programem només l'esquelet o estructura bàsica que uneix tot. Per últim existeix el Javascript que permet
-  el comportament interactiu i els canvis. La suma de HTML més CSS més Javascript permet fer qualsevol pàgina web. Els 
-  videojocs, tenen molt Javascript. Per exemple: Si nosaltes fòssim una pàgina web seriem l'esquelet = HTML, després
-  CSS seria la nostra roba inclós la nostra carn i el Javascript ens permetria: respirar, moure'ns, estudiar...etc.
-  En una casa HTML serien les bigues i les parets, l'estil seria la pintura de les parets, i el Javascript seria l'alarma
- el timbre, els llums o el rec automàtic.-->
+    <!-- Meta vol dir merainformació, és a dir informació, charset vol a dir conjunt (set) de caracters
+  i (char) i (UTF-8) és un format que permet que surti lletres con la  "Ç" o la "Ñ" o "els accents" i un milió de caracters i 
+  emoticones diferents. UTF significa Unincode Transformation Format de 8 bits-->
   
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- És una metainformació que iu que tot el que veurem en aquesta pàgina s'adaptara al tamany del dispositiu perquè
+  width és l'amplada i  device-width. Vol dir que es veura bé en un mòbil, tablet, PC, cinema etc. Això és diu disseny
+  adaptable o "responsive" "design"-->
+  <title> Compara IA i Google Acadèmic </title>
+  <!-- Que "title" és el títol de la pestanya del navegador. -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- La línia aterior fa que sigui posible crear un menú desplegable amb bootstrap i que les línies -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" rel="stylesheet">
   <style>
-    /*L'etiqueta de dalt significa que cambiem de llenguatge i ara escribim en CSS. Ara els comentaris es posen amb un
-   asterisc i una barra inclinada a diferència del HTML que es posava <!-- -->. Si porta asterisc barra és un comentari multilinia
-    i si porta dos barres inclinades al principi i cap al final és un comentari d'una linia per Javascript.*/
- /* L'estructura del CSS no té menor que ni major que. Sempre té l'estructura
-    etiqueta {
-    propietat1: valor1;
-    propietat2: valor2
-    {
-    
-    Exemples:
-    En el codi HTML jo he escrit un titol <h1> Estudiem la Pera </h1>
-    h1 és una etiqueta de HTML que permet fer titols molt grans com h2 que faria el titol més petit fins a h6 que és el més petit possible
-     En el codi CSS el que fem es modificar el HTML, si vull modificar el titol h1 he d'ecriure:
-    h1{
-    color: green;
-    font-size: 32 px;
-    font-family: sans-serif;
-    }
-    Amb això hem aconseguit cambiar l'estil del titol, concretament el color negre-verd i la mida és 32 pixels i el tipus de lletra és sans-serif*/
-    /*Només hi ha tres tipus de families de lletres que es diuen: sans-serif, serif i monospace*/
-    
     /* 1. Submenús en mode fosc */
     body[data-bs-theme="dark"] .dropdown-menu {
       background-color: #2c2c2c !important;
       border-color: #444;
     }
+   <!-- Les pàgines web que comencen amb CDN Content Delivery Network són molt important en informàtica
+    i en codi perquè fan possible incloure en el nostre codi una biblioteca. En aquest cas la biblioteca és
+    del tipus CCS "Cascade style Sheet"= Fulls D'estils en Cascada. No sabré perquè acaba en .CSS.
+    CSS és un llenguatge de programació diferent a HTML. Amb CSS podem canviar l'estil de la web per
+    exemple tipus de lletra, marges, la mida de la lletra, els colors, estil...etc. En canvi, amb HTML
+    programem només l'esquelet o l'estructura bàsica que uneix tot. Per últim existeix el Javascript
+    que permet el comportament interactiu i els canvis. La suma de HTML  + Javascript + CSS permet fer
+    qualsevol web. Els videojocs tindran molt Javascript. Per exemple: Si nosaltres fosim una pàgina web
+    seriem l'esquelet seria= HTML , després CSS seria la nosttra orba inclós la nostra carn i el Javascript
+    ens permetria respirar, moure, estudiar..etc. En una casa seria HTML = les bigues i les parets, 
+    l'estil seria les pintures de les parets i el Javascript seria l'alarma, el timbre, els llumss o el rec
+    automàtic-->
     body[data-bs-theme="dark"] .dropdown-item {
       color: #f8f9fa !important;
-    }
+    /*L'etiqueta de dalt significa que canviem de llenguatge i ara escrivim en CSS. Ara els comentaris
+     es posen amb un "asterisc" i una barra inclinada, a diferència dels comentaris del HTML que és
+     posava menor que <!-- -->. Si porta asterisc barra és un comentari multilineal i si 
+     porta només dos barres a l'inici es un comentari d'una línea per Javascript.*/
+     /*L'estructura del CSS no té el menor que ni major que. Sempre té l'estructura
+     etiqueta {
+     propietat1: valor1;
+     propietat2: valor2
+     }
+    
+     Exemles:
+     En el codi HTML jo he escrit un títol: <h1> Estudiem la mandarina</h1>
+     H1 és una etiqueta de HTML que permet fer títols fer més grans, h2 faria títols més petits fins h6 molt petit.
+     En el codi CSS el que fem es modificar el HTML, si vull modificar el títol h1 he de'escriure:
+     ¨h1{
+     color:yellow;
+     font-size:33px;
+     font-family:sans-serif;
+     }
+     Amb això hem aconseguit canviar l'estil del títo, concretament el color ara es groc, abans era negre,
+     la mida és 33 pixels i el tipus de lletra és sans-serif*/
+     /*Només hi han tres tipus de famílies de lletra: serif, sans-serif i monospace*/
+     <!--Els tres tipus de família de lletres utilitzen de forma diferent i tenen característiques
+     diferents. La paraula Serif es tradueix a vegades com a "Serifa" però el nom correcte és "Gràcia" i 
+    serien els adornaments que tenen la lletres-->
+     1.Submenús en mode fosc */
     body[data-bs-theme="dark"] .dropdown-item:hover,
     body[data-bs-theme="dark"] .dropdown-item:focus {
       background-color: #3c3c3c !important;
@@ -114,7 +118,7 @@ text significa que va més enllà del text, imatges, videos, enllaços, gifs, st
       <!-- 5. Logo i text -->
       <a class="navbar-brand d-flex align-items-center" href="#">
         <img src="logo.png" alt="Logo" class="logo rounded-circle me-2">
-        <span class="fw-bold">Web del Wasim</span>
+        <span class="fw-bold">Web del Wasim </span>
       </a>
 
       <!-- Botó menú mòbil -->
@@ -128,10 +132,10 @@ text significa que va més enllà del text, imatges, videos, enllaços, gifs, st
           <!-- Projecte 1 -->
           <li class="nav-item dropdown">
             <a class="nav-link dropdown-toggle" href="#" id="proj1Dropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
-              <i class="fa-solid fa-diagram-project me-1"></i> IA vs Google acadèmic
+              <i class="fa-solid fa-diagram-project me-1"></i> IA vs Google Acadèmic
             </a>
             <ul class="dropdown-menu" aria-labelledby="proj1Dropdown">
-              <li><a class="dropdown-item" href="https://welyemla-creat.github.io"><i class="fa-solid fa-code me-1"></i>Menú Principal</a></li>
+              <li><a class="dropdown-item" href="https://welyemla-creat.github.io/"><i class="fa-solid fa-code me-1"></i> Comparem fonts d'informació</a></li>
               <li><a class="dropdown-item" href="https://welyemla-creat.github.io/t.html"><i class="fa-solid fa-database me-1"></i>T de Student</a></li>
             </ul>
           </li>
@@ -154,37 +158,26 @@ text significa que va més enllà del text, imatges, videos, enllaços, gifs, st
 
   <!-- Contingut -->
   <main class="container py-5">
-    <h1 class="display-5 fw-bold mb-4">Comparació de la IA i google acadèmic</h1>
-     <p class="lead">La IA que utilitzarem es un LLM o model de llenguatge gegant com chatgpt i Gemini,Claude, Copilot, Grok i perplexity
-       <a href="https://agora.xtec.cat/ies-pompeu-fabra-martorell/">Institut Pompeu Fabra</a> de la matèria de Digitalització</p>
-    <p class="lead">Aquesta és una plantilla web amb menú desplegable, icones Font Awesome, mode clar i fosc, i disseny responsiu per mòbil i ordinador utilitzant Bootstrap 5.3.8.
-      Aquest és el punt de partida per editar tot i fer projectes amb el professor Francesc Pérez.</p>
- <p class="lead">Els temes que farem els tres trimestres són:
- <ul>
-    L'objectiu és tenir un <b>esperit crític i científic</b> en la recerca d'informació comparant l'informació
-     de '<a href="https://scholar.google.com/?hl=ca/"> Google Acadèmic</a> amb
-       un model de llenguatge gegant
-      <i> LLM (Large Language Model)/</i> que no és 
-       intel·ligència artificial general perquè no existeix perquè és inteligencia artificial estreta.
-       Cada estudiant estudiarà una fruita o verdura diferent i compararem 
-       jo en el meu cas estudiaré el Kiwi ecològica i convencional
-   concretament si hi ha diferencies estadísticament significatives i
-       si té més nutrients beneficiosos com: 
-       vitamines, minerals, polifenols, carotenoides... etc, un kiwi ecològic o convencional</p>
- <p class="lead"> He buscat en google acadèmic "actinida deliciosa conventional vs organic" i he trobat diversos
-   articles científics que citaré en format APA7 amb taules i gràfics amb experiments reals</p>
-  
-       <p class="lead"> El primer article que compararé amb una IA té la següent referència APA7.
-         APA7 vol dir associació Americana de Psicòlegs sèptima edició. És molt important perquè és un sistema
-         de citar articles científics que comença amb emb els cognoms dels autors i l'inicial del nom seguit de
-         l'any de publicació entre parèntesi i a continuació el títol de l'article i el nom de la revista i 
-         per finalitzar en volum de la revista i la pàgina inicial i final</p>
-      
-         <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
-         <script>
+    <h1 class="display-5 fw-bold mb-4">Comparació de IA i Google Acadèmic</h1>
+    <p class="lead">Vull comparar diverses eines de IA amb  <a href="https://scholar.google.com/?hl=es">Google Acadèmic</a>. En el meu cas he de comparar el kiwi ecologic i convencional.
+      En aquesta pàgina trobaras informació sobre els nutrients del kiwi de cultiu ecologic o 
+      cultiu convencional</p>
+    <p> Els nutrients que compararem són:Vitamines,minerals,polifenols,carotenoides...etc</p>
+    <p></p><i> LLM(Lange Language Model)</i> que no és intel·ligencia artificial general perque és intel·ligencia artificial estreta.
+  Jo estudiare el kiwi, concretamnet si hi ha diferència estadisticament significatives entre la llimona ecològica i convencional.
+  Es a dir, si té més nutrients beneficiosos com: vitamines,minerals,polifenols,carotenoides...etc, una llimona ecològica o convencional.</p>
+    <p class="lead"> He buscat en Google Acadèmic "Actinida deliciosa conventional" i he trobat diversos
+      articles científics que citaré en format APA7 amb taules i gràfics amb experiments reals</p>
+     <p class="lead"> El primer article que compararé amb una IA té la seguent referència APA7. APA7 vol dir Associació Americana
+       de Psicólegs sèptima edició. És molt important perquè és un sistema de citar articles científics que comença amb el cognoms dels autors 
+       i l'inicial del nom seguit de l'any de poblicació entre parèntesi i a continuació el títol de l'article i el nom de la revista i per
+     finalitzar el volum de la revista i la pàgina inicial i final</p>
+    <p class="lead">M. Nunes-Damaceno, N. Muñoz-Ferreiro, M.A. Romero-Rodríguez, M.L. Vázquez-Odériz. A comparison of kiwi fruit from conventional, integrated and organic production systems.<a href="https://www.sciencedirect.com/science/article/abs/pii/S0023643813001539"> [cite: 1] </a>
+      <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+  <script>
     // Mode clar/fosc amb canvi d'icona
     const themeToggle = document.getElementById('themeToggle');
-    const themeIcon = themeToggle.querySelector('i'); 
+    const themeIcon = themeToggle.querySelector('i');
 
     themeToggle.addEventListener('click', () => {
       if (document.body.getAttribute('data-bs-theme') === 'dark') {
